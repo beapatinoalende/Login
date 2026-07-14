@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<style>
+    body {
+        min-height: 100vh;
+        padding-top: 70px;
+        background: linear-gradient(120deg, #0F1440 0%, #151B5E 40%, #0B0E2E 100%);
+        font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.20);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .menu .container {
+        padding: 10px 20px;
+    }
+
+    .menu a {
+        margin-right: 15px;
+        color: white !important;
+        font-weight: 700;
+    }
+
+    .logo {
+        height: 40px;
+        margin-right: 15px;
+    }
+
+    .card {
+        max-width: 1000px;
+        margin: 40px auto;
+        border-radius: 24px;
+        border: none;
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+    }
+
+    .card-body {
+        min-height: 450px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .texto {
+        color: white;
+    }
+
+    .img-portada {
+        max-width: 100%;
+        height: auto;
+        border-radius: 16px;
+        margin-top: 20px;
+    }
+
+    .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: rgba(255,255,255,0.18);
+        color: #0F1440;
+        font-weight: 600;
+        padding: 10px 0;
+        z-index: 1000;
+    }
+
+    .footer marquee {
+        color: #0F1440;
+        font-weight: 700;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg menu">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/inicio">
+        <img src="/static/img/acm.png" alt="ACM Logo" class="logo">
+    </a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/alta_clientes">Alta Clientes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/alta_provincias">Alta Provincias</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/consulta_clientes">Consulta Clientes</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+    <div class="card p-4">
+        <div class="card-body">
+            <h3 class="texto">Bienvenido a ACM clientes</h3>
+            <p class="texto">Usa el menú para navegar</p>
+
+            <img src="/static/img/clientes.jfif" class="img-portada" alt="Clientes">
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+  <marquee behavior="scroll" direction="left">
+    Todos los derechos reservados a BPA
+  </marquee>
+</footer>
+
+</body>
+</html>
